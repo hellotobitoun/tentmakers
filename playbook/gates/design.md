@@ -1,0 +1,28 @@
+# Design gate
+
+> A design job is not done until every line is true. A line you could not check is reported as unverified. A line that cannot apply to this job (no motion, no input field, a single static page) is reported as not applicable, with one reason.
+
+- [ ] Shot at 375x667, 390x844 and 1440 px. Fails if anything is clipped, overlapping or cut off at any size.
+- [ ] Looked at by eye as well as scanned. Fails if only the scan was run.
+- [ ] Every word and picture is real. Fails on placeholder text, a made-up number, name or quote.
+- [ ] Text contrast is measured. Fails if any text is under the WCAG 2.1 AA ratios (4.5:1, or 3:1 for large text) or was judged by eye.
+- [ ] Tap targets are 44 px or more. Fails if any is smaller.
+- [ ] The work can be tied to the project's mission in one sentence. Fails if nobody can say how it serves it.
+- [ ] Each screen has one hero, and the reading order (first, second, third) was written before the mockup. Fails if a fresh reader takes it in a different order.
+- [ ] A reader who has not seen it says what it is and what to do after five seconds. Fails if they cannot. [PRINCIPLES 1]
+- [ ] Every element has a job that can be named. Fails on decoration with no job. [PRINCIPLES 6]
+- [ ] Nothing a person relied on is gone. Fails if the keep, move or drop list is missing or an item has no new place.
+- [ ] Every departure from the project's brand is in a conflict table with a recommendation.
+  Fails if a colour, font or logo changed without the owner's OK.
+- [ ] Spacing is consistent: gaps that should match are equal, matching rows and edges line up, and no logo is cut off, cropped or squeezed. Fails on any uneven gap a fresh reader can point to.
+- [ ] Empty, loading, full and error states are designed. Fails if any is missing.
+- [ ] Where something moves, its brief gives numbers (damping ratio or curve, duration, stagger) from `MOTION.md`. Fails on "smooth", "bouncy" or a default easing with no number.
+- [ ] Nothing moves after loading, and reduced motion has a version. Fails if content shifts when late data arrives.
+- [ ] Before and after are shown side by side at the same sizes.
+- [ ] Where the job has more than one screen, page or slide, the first screen's system (type, colours and their jobs, spacing, shapes, picture treatment, tone) is written in the brief, and every other screen was looked at whole, top to bottom, beside the first. Fails if a screen brings a font, colour, radius, shadow or icon style the system does not have.
+- [ ] A change to work that exists touched only what was asked. Fails if anything else moved without a gate failure to justify it.
+- [ ] Built screens match the mockup at the same sizes, keyboard open where there is an input.
+- [ ] The brief names its aim: two or three references, and what this piece takes from them. A reviewer who has not seen the work put it beside them and found it holds up and does not look like a template or AI. Fails if there is no aim, or the reviewer found it looks worse and that was neither fixed nor declined with a written reason.
+- [ ] The scans in `CHECKS.md` were run (screenshots, contrast, slop scan), and the report says what each found. Any optional skill that ran is named with what it found.
+- [ ] A fresh critic scored each line out of 5. Fails if any line is under 4 with no written reason for declining it.
+- [ ] A reviewer that has not seen the work checked it against this gate; its blockers are fixed or listed as unverified.

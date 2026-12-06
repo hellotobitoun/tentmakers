@@ -1,0 +1,14 @@
+{
+  "name": "plumbline",
+  "owner": {
+    "name": "O. Arowolaju",
+    "url": "https://oluaju.com"
+  },
+  "plugins": [
+    {
+      "name": "plumbline",
+      "source": "./",
+      "description": "/design, /build and /media, checked against a line before they count as done."
+    }
+  ]
+}

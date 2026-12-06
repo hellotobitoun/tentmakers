@@ -1,0 +1,20 @@
+{
+  "name": "plumbline",
+  "version": "1.0.0",
+  "description": "Check every job against a line before it counts as done. /design, /build and /media load the project's brand and past corrections, write a brief, do the work, pass a written gate, get a fresh review, and report. Includes read-only reviewer agents.",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "engineering",
+    "marketing",
+    "workflow",
+    "review",
+    "brand"
+  ],
+  "author": {
+    "name": "O. Arowolaju",
+    "url": "https://oluaju.com"
+  },
+  "homepage": "https://oluaju.com",
+  "repository": "https://github.com/oluaju/plumbline"
+}

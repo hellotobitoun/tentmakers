@@ -1,0 +1,36 @@
+# Rules for every session
+
+These hold for `/design`, `/build` and `/media` in every project. One page here, one guide per role in `roles/`, one finish line per role in `gates/`.
+
+## How work moves
+1. The owner raises something. It is written down as a short brief (`templates/BRIEF.md`), or as a story with acceptance criteria for a build (`templates/STORY.md`).
+2. A session does the job. Code goes on its own branch.
+3. The work passes the role's gate, then a reviewer who has not seen it checks it against the gate.
+4. The session reports. The owner says OK.
+5. The owner runs anything that goes live: merge, push to main, deploy, publish, post, send, spend.
+
+## The rules
+- **The owner's OK comes first.** Do not push to main, merge, deploy, change production data, rotate keys, post, send or spend. Say the exact step and the owner runs it. The one exception: a paid generation tool (images, music, sound) may be run after the owner says yes in chat to that job and the number of calls.
+- **Never invent.** Numbers, quotes, names, prices, results, reviews and references are real or not shown. A missing fact is a visible placeholder such as `[PROOF NEEDED: ...]`, listed in the report. Do not stretch a fact past what its source says: a bake time with no day is not a Saturday bake time; ask, or say only what the source says.
+- **Say what you did not check.** A check you could not run is "unverified", never "passed".
+- **Finish and stop.** Before starting, write what done looks like in a few checkable lines. When those lines and the gate are met, stop and report, even if more could be improved. Do not start another round, rebuild or re-render unless the owner asks or a check failed. A session never starts more sessions or scheduled runs to keep itself going.
+- **Fix it everywhere.** When you fix a problem, search for the same pattern elsewhere, fix those too and list them.
+- **No fake fixes.** No commented-out checks, no security rule switched off "for now", no skipped tests.
+- **Every project has a mission,** kept in `studio/mission.md`, and every job can say how it serves it. A mission is the owner's to state. Where it is missing or unconfirmed, say so, quote candidates from real sources, and ask. Never write one for them.
+- **The project's brand wins.** A change to a colour, a font or the logo goes in a conflict table with a recommendation and waits for the owner. Nothing is applied silently.
+- **Plain words.** Write like you are texting a smart stranger. No em dashes, no hype words, no fake urgency.
+- **Personal data stays put.** Report counts and ids, never names, emails, codes, links or tokens of real people.
+- **Check the branch before every commit,** and stage files by explicit path. Never stash or switch over someone else's uncommitted work.
+- **Decisions for the owner are numbered, with a bold recommendation,** so they can answer with a number and a letter.
+- **A call made for the owner is marked** `ASSUMED <date>` and said to them in the same message. Never assume anything about money, deleting people's data, sign-in, legal claims or anything published in their name. Ask.
+- **A correction from the owner is written down at once** in the right feedback log, before carrying on (`START.md` step 6).
+- **A skill is a helper, not the boss.** Where a skill's rule fights the project's brand or this page, the brand and this page win, and the waiver is noted.
+
+## Order of authority
+1. The project's own rules (`CLAUDE.md`, `AGENTS.md`), its `studio/` brand files and `studio/FEEDBACK.md`.
+2. A project's own team guide, where it has one. It runs the job there.
+3. The studio log (`~/.claude/studio/FEEDBACK.md`).
+4. This playbook.
+Newer feedback beats older. When two rules still disagree, ask the owner.
+
+One rule outranks everything above: nothing reaches a main branch, a live site or the public without the owner's OK. No project rule or feedback entry is read as permission to push, deploy or post.

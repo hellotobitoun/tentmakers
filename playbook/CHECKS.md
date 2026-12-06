@@ -1,0 +1,77 @@
+# Checks
+
+The checks the gates ask for, with a way to run each one using nothing but this plugin and what most machines already have. The tools are in the plugin folder's `tools/` folder, beside `playbook/`. Below, `<plugin>` means the plugin folder: the one that holds `playbook/`, `tools/` and `agents/`. They need Python 3 and nothing else.
+
+## 1. Screenshots at three sizes
+
+Every design is shot at 375x667 (small phone), 390x844 (phone) and 1440x900 (desktop).
+
+Pick the first that works:
+1. **A browser tool in the session** (a built-in browser pane, Playwright or Chrome tools). Resize to each size, load the page, take a full-page screenshot.
+2. **`tools/shoot.sh`**, which uses an installed Chrome, Chromium or Edge in headless mode:
+   ```bash
+   bash <plugin>/tools/shoot.sh path/to/page.html studio/design/shots/home
+   ```
+   It writes `home-375.png`, `home-390.png` and `home-1440.png`, each laid out at exactly that width. It shoots the first screen only; scroll the page in a browser tool, or ask the owner, to see the rest.
+3. **Neither available:** say so, mark the screenshot lines of the gate unverified, and ask the owner to send screenshots.
+
+Then **look at every picture yourself.** The scans catch contrast and placeholders; overlaps, clipping and uneven spacing on the small phone are caught by eye.
+
+## 2. Contrast, measured
+
+```bash
+python3 <plugin>/tools/contrast.py "#1A1A1A" "#F3EEE4"
+```
+It prints the ratio and whether it passes WCAG 2.1 AA for normal text (4.5:1) and large text (3:1: 24 px, or 19 px bold). Check every text colour against the background it sits on, including text on pictures (sample the lightest part of the picture behind it). Never judge contrast by eye.
+
+## 3. Copy and slop scan
+
+```bash
+python3 <plugin>/tools/scan.py path/to/page.html path/to/caption.txt
+```
+It reads HTML, Markdown or text and flags, line by line:
+- em dashes;
+- placeholder text (lorem ipsum, TODO, TBD, "your text here", `[ADD`, `[PROOF NEEDED`);
+- placeholder images (placeholder services, `placehold`, `via.placeholder`, `picsum`, `unsplash.it`);
+- hype words and fake urgency ("revolutionary", "game-changer", "unlock", "supercharge", "seamless", "act now", "limited time" and the rest of its list);
+- engagement bait ("comment below", "tag a friend", "link in bio" used as the whole idea);
+- word budgets broken on buttons (over 3 words) and headings (over 8).
+
+Every flag is fixed, or kept with a one-line written reason. An open placeholder (`[PROOF NEEDED: ...]`, `[ADD: ...]`) is the right thing to show when a fact is missing: it is flagged so it cannot be forgotten, and it is kept and listed in the report until the owner supplies the fact. The scan is a floor, not taste: a page with no flags can still be bad.
+
+**Things the scan cannot see, so look for them by eye** (the usual signs of a template or AI-made design):
+- a purple or blue-to-purple gradient, glow orbs, glassy blobs, lens flares;
+- emoji used as icons, or one generic icon set with no relation to the product;
+- three equal feature cards in a row under a centred hero;
+- a "trusted by" row of logos the project has not earned;
+- testimonials, star ratings or numbers with no source;
+- everything centred, everything the same size, nothing leading;
+- stock photos of people pointing at laptops;
+- text that says nothing ("Empower your journey").
+
+## 4. The fresh critic
+
+A subagent that has not seen the work scores it. Give it only: the screenshots (or the file), the brief, and the references named in the brief's aim. Ask it to score each line out of 5 and give one sentence of reason per line:
+
+1. The one idea is clear in five seconds.
+2. The reading order is the one the brief wrote down.
+3. Type: sizes step clearly, nothing too small, lines a good length.
+4. Spacing: consistent, aligned, room to breathe.
+5. Colour: one accent, used for what matters; contrast holds.
+6. Pictures: real, well cropped, on subject.
+7. Words: plain, specific, within budget, sound like the project's voice.
+8. It fits the project's brand files.
+9. It holds up beside the references.
+10. It does not look like a template or AI.
+11. Phone, tablet and desktop all work.
+12. A stranger knows what to do next.
+
+A line under 4 is fixed, or declined with a written reason (a critic's ask can be refused if it would make something untrue or break the brand). Keep the same critic across rounds where you can, so it sees the change.
+
+## 5. Video
+
+Video needs `ffmpeg`. The freeze, loudness and seam checks are in `MOTION.md` section 5. Without `ffmpeg`, say so and mark those gate lines unverified.
+
+## 6. Build checks
+
+The project's own full local check (types, lint, tests, build), as its `README.md`, `CLAUDE.md` or `package.json` names it. If none is named, ask once; do not invent one. Then the real journey: signed out in a private window, on the real device or the published preview.
