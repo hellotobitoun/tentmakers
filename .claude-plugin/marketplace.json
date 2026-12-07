@@ -1,5 +1,6 @@
 {
   "name": "plumbline",
+  "description": "Check every job against a line before it counts as done.",
   "owner": {
     "name": "O. Arowolaju",
     "url": "https://oluaju.com"

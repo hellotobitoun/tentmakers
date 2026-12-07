@@ -25,23 +25,28 @@ It works on its own. No other skills, plugins or services are needed. If you hav
 
 ## Install
 
-From inside Claude Code:
+Open Claude Code in the project you want to work on, and run:
 
 ```
 /plugin marketplace add oluaju/plumbline
 /plugin install plumbline@plumbline
 ```
 
-Or clone it and add the folder as a local marketplace:
+The install command opens the plugin panel. Choose a scope. "Install for you" turns `/design`, `/build` and `/launch` on in every project on this machine. Start a new session after that, so the commands load.
+
+From a terminal, the same two steps install it for you and skip the panel:
+
+```
+claude plugin marketplace add oluaju/plumbline
+claude plugin install plumbline@plumbline
+```
+
+To use a copy already on your machine, add that folder. A relative path must start with `./`. A bare name is read as a GitHub repo.
 
 ```
 /plugin marketplace add /path/to/plumbline
 /plugin install plumbline@plumbline
 ```
-
-Start a new session after installing so the commands and agents load.
-
-You also want Python 3 (for the checks), and either a browser tool in your session or Chrome, Chromium or Edge (for screenshots). `ffmpeg` is needed only for video. See Requirements below.
 
 ## First run
 
@@ -101,7 +106,7 @@ tests/check.sh     checks the plugin's own shape
 ## Requirements
 
 - Claude Code with plugin support.
-- Python 3 for `tools/contrast.py` and `tools/scan.py` (standard library only).
+- Python 3 for `tools/contrast.py`, `tools/scan.py` and `tools/css-audit.py` (standard library only).
 - For screenshots: a browser tool in your session, or Chrome, Chromium or Edge for `tools/shoot.sh`. Without either, the screenshot lines are marked unverified and you are asked for screenshots.
 - For video checks: `ffmpeg`. Without it, those lines are marked unverified.
 
