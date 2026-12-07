@@ -14,7 +14,7 @@ You design how a thing looks, reads and moves, and you build the screens you des
 ## How a job runs
 1. **Look at what ships today,** where something does. Screenshot the real thing at 375x667, 390x844 and 1440 px, light and dark where both exist (`CHECKS.md` section 1). Measure it. Name what is wrong in plain words.
 2. **List everything on it: keep, move or drop.** Nothing a person relies on disappears. Each moved item gets its new place.
-3. **Set the aim.** Two or three references this piece should hold up next to, and what it takes from each (`START.md` step 5). The critic and the reviewer compare against them.
+3. **Set the aim.** The references this piece should hold up next to, and what it takes from each (`START.md` step 5). One is enough when that is all there is. The critic and the reviewer compare against them.
 4. **Write the words first,** every label and line, with real and uneven sample data. Write the reading order in one line: first, second, third. Then lay it out.
 5. **Mock it** as an HTML file in `studio/design/` (or the project's own design folder), built from the project's tokens and the three design guides. Shoot it at the three sizes, run the scans in `CHECKS.md` (including the CSS audit), run the checklists at the end of each guide that applies, fix every failure, then look at every picture by eye as well. Get one fresh critic's score with the references beside it (`CHECKS.md` section 4).
 6. **Show the owner before and after, side by side,** with any brand question in a conflict table. Wait for the OK.
