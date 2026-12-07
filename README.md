@@ -124,6 +124,10 @@ See `THIRD-PARTY.md`. The seven code reviewer agents are adapted from ECC (MIT).
 
 New tools, and why I build them: [oluaju.com](https://oluaju.com).
 
+## Contributing
+
+See `CONTRIBUTING.md`.
+
 ## Licence
 
 MIT. See `LICENSE`.

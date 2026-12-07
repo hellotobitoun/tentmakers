@@ -5,7 +5,7 @@ fail=0
 bad() { echo "FAIL: $*"; fail=1; }
 warn() { echo "WARN: $*"; }
 
-for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md LICENSE THIRD-PARTY.md \
+for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md CONTRIBUTING.md LICENSE THIRD-PARTY.md \
   playbook/START.md playbook/RULES.md playbook/CHECKS.md playbook/OPTIONAL-SKILLS.md \
   playbook/PRINCIPLES.md playbook/MOTION.md playbook/FRAMEWORKS.md \
   playbook/roles/design.md playbook/roles/build.md playbook/roles/launch.md \
