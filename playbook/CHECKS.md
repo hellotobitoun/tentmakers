@@ -49,6 +49,13 @@ Every flag is fixed, or kept with a one-line written reason. An open placeholder
 - stock photos of people pointing at laptops;
 - text that says nothing ("Empower your journey").
 
+## 3b. CSS audit
+
+```bash
+python3 <plugin>/tools/css-audit.py path/to/styles.css path/to/page.html
+```
+It reads CSS files or the `<style>` blocks of HTML and flags, by line: font sizes not from a token, margins, padding and gaps off the 4 px grid or off the spacing scale (`--scale` sets the project's own), raw colours outside the token block (`:root`), transition and animation times and curves typed by hand, `transition: all`, transitions on layout properties, animations that run forever, `:hover` rules not inside `@media (hover: hover)`, and animation with no `prefers-reduced-motion` anywhere. It also lists every distinct corner and shadow value, so a second card or shadow is easy to spot. It answers the lines marked (audit) in `design/consistency.md` section 5 and lines 4 and 11 of the motion audit in `design/interaction.md` section 5. It does not check named colours, rem or em spacing, rules inside `@keyframes`, or native CSS nesting; look for those by eye. Each flag is fixed or kept with a written reason.
+
 ## 4. The fresh critic
 
 A subagent that has not seen the work scores it. Give it only: the screenshots (or the file), the brief, and the references named in the brief's aim. Ask it to score each line out of 5 and give one sentence of reason per line:

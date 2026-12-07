@@ -12,5 +12,8 @@ Each file names its sources at the end. Nothing below is quoted at length or rep
 - `playbook/MOTION.md`: motion numbers and checks from an X article by Florence (@flxrnc), in our own words.
 - `playbook/FRAMEWORKS.md`: eleven marketing frameworks, each credited to its original author and book, summarised from an X post by Kunal Gandhi (@kunalvg).
 
+## Design guides
+- `playbook/design/interaction.md`, `consistency.md` and `app-shell.md` summarise public design systems and standards (Material 3, Apple HIG, IBM Carbon, Atlassian, Shopify Polaris, GOV.UK, WCAG 2.2, MDN, web.dev, Nielsen Norman Group, Every Layout, Utopia, Refactoring UI), in our own words, with links at the end of each file. Their topics were suggested by the names of a set of paid skills; those skills were not read or copied.
+
 ## Method notes
 - `playbook/roles/design.md` takes method from the Juice plugin's public skill text (writing down a screen's system before extending it, carrying a look into other formats, changing only what was asked), in our own words.

@@ -17,6 +17,7 @@ It works on its own. No other skills, plugins or services are needed. If you hav
 ## What it is good at
 
 - **Not inventing things.** Numbers, quotes, names, prices, reviews and references are real or shown as a visible `[PROOF NEEDED: ...]`.
+- **Craft you can check.** Guides for motion and feedback, type and spacing, components and colour, and app shells, each with a yes/no checklist an agent can run, plus a CSS audit that finds stray sizes, colours and timings.
 - **Holding to your brand.** Your colours, type, voice and mission win over any skill's taste. A change goes in a conflict table and waits for you.
 - **Remembering corrections.** When you correct it, it writes your words to a feedback log, and every later session reads it.
 - **Finishing.** Each job writes what done means before starting, checks it against a gate, and stops when it is met. No endless rebuild loops.
@@ -85,13 +86,14 @@ playbook/
   roles/           how a design, build or media job runs, and what good looks like
   gates/           the finish line for each role, one checkable line at a time
   CHECKS.md        how to run each check with only this plugin
+  design/          interaction, consistency and app-shell guides, each ending in a checklist
   PRINCIPLES.md    design principles that can be checked
   MOTION.md        numbers and checks for anything that moves
   FRAMEWORKS.md    marketing frameworks and when to use each
   OPTIONAL-SKILLS.md  skills that help if installed, and the rules when they disagree
   templates/       project, status, brief, story, report, feedback, brand files
 agents/            gate-reviewer plus seven read-only code reviewers
-tools/             contrast.py, scan.py, shoot.sh
+tools/             contrast.py, scan.py, css-audit.py, shoot.sh
 examples/          a made-up project with every file filled in
 tests/check.sh     checks the plugin's own shape
 ```

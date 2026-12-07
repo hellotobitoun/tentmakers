@@ -16,6 +16,7 @@
   Fails if a colour, font or logo changed without the owner's OK.
 - [ ] Spacing is consistent: gaps that should match are equal, matching rows and edges line up, and no logo is cut off, cropped or squeezed. Fails on any uneven gap a fresh reader can point to.
 - [ ] Empty, loading, full and error states are designed. Fails if any is missing.
+- [ ] The checklists in the design guides that apply were run and reported line by line: the motion audit (`design/interaction.md` section 5) where anything moves, the pre-ship pass (`design/consistency.md` section 5) always, and the prototype review (`design/app-shell.md` section 5) for app screens. Fails on a "no" left with no written reason.
 - [ ] Where something moves, its brief gives numbers (damping ratio or curve, duration, stagger) from `MOTION.md`. Fails on "smooth", "bouncy" or a default easing with no number.
 - [ ] Nothing moves after loading, and reduced motion has a version. Fails if content shifts when late data arrives.
 - [ ] Before and after are shown side by side at the same sizes.

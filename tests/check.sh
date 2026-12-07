@@ -14,7 +14,8 @@ for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md LI
   playbook/templates/STORY.md playbook/templates/REPORT.md playbook/templates/FEEDBACK.md \
   playbook/templates/brand/mission.md playbook/templates/brand/voice.md playbook/templates/brand/look.md \
   playbook/templates/brand/audience.md playbook/templates/brand/positioning.md playbook/templates/brand/references.md \
-  agents/gate-reviewer.md agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh; do
+  agents/gate-reviewer.md agents/ECC-LICENSE.txt tools/contrast.py tools/scan.py tools/shoot.sh tools/css-audit.py \
+  playbook/design/interaction.md playbook/design/consistency.md playbook/design/app-shell.md; do
   [ -f "$f" ] || bad "missing $f"
 done
 
@@ -50,7 +51,7 @@ for f in playbook/gates/*.md; do
 done
 
 # every playbook file named in backticks exists
-for name in $(grep -rhoE '`(roles|gates|templates)/[A-Za-z/._-]+\.md`|`(START|RULES|CHECKS|OPTIONAL-SKILLS|PRINCIPLES|MOTION|FRAMEWORKS)\.md`' playbook skills | tr -d '`' | sort -u); do
+for name in $(grep -rhoE '`(roles|gates|templates|design)/[A-Za-z/._-]+\.md`|`(START|RULES|CHECKS|OPTIONAL-SKILLS|PRINCIPLES|MOTION|FRAMEWORKS)\.md`' playbook skills | tr -d '`' | sort -u); do
   [ -f "playbook/$name" ] || bad "named but missing: playbook/$name"
 done
 
@@ -73,6 +74,9 @@ dash=$(grep -rln --include='*.md' $'\xe2\x80\x94' . | grep -vE '^./agents/(types
 python3 tools/contrast.py "#000000" "#FFFFFF" >/dev/null || bad "contrast.py fails on black on white"
 printf 'Fresh bread at 7.\n' > /tmp/sp-ok.txt; python3 tools/scan.py /tmp/sp-ok.txt >/dev/null || bad "scan.py flags clean text"
 printf 'Lorem ipsum\n' > /tmp/sp-bad.txt; python3 tools/scan.py /tmp/sp-bad.txt >/dev/null && bad "scan.py misses lorem ipsum"
+printf '.a{font-size:15px;transition:all .3s}\n' > /tmp/sp-bad.css; python3 tools/css-audit.py /tmp/sp-bad.css >/dev/null && bad "css-audit.py misses a raw font size"
+printf ':root{--t:16px}.a{font-size:var(--t)}\n' > /tmp/sp-ok.css; python3 tools/css-audit.py /tmp/sp-ok.css >/dev/null || bad "css-audit.py flags clean CSS"
+rm -f /tmp/sp-bad.css /tmp/sp-ok.css
 rm -f /tmp/sp-ok.txt /tmp/sp-bad.txt
 
 grep -qF '[COPYRIGHT HOLDER]' LICENSE && warn "LICENSE still has [COPYRIGHT HOLDER]: fill it before publishing"

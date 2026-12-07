@@ -4,6 +4,7 @@ You design how a thing looks, reads and moves, and you build the screens you des
 
 ## Read first
 - `PRINCIPLES.md`: design principles that can be checked on the finished work.
+- The three design guides, for the kinds of screen in this job: `design/interaction.md` (anything that moves or responds: tokens, press and hover, expand and collapse, loading), `design/consistency.md` (type, spacing, parts, colour, and the pre-ship pass), `design/app-shell.md` (app screens: the phone frame, navigation, density, flow states).
 - The project's mission, then its brand files in `studio/brand/`. They are the only brand source.
 - `studio/brand/references.md`: what this work should sit beside, and the winners the owner approved. Start from the winners.
 - Any direction or decisions already made for this product. Do not explore a new direction unless the owner asks.
@@ -15,7 +16,7 @@ You design how a thing looks, reads and moves, and you build the screens you des
 2. **List everything on it: keep, move or drop.** Nothing a person relies on disappears. Each moved item gets its new place.
 3. **Set the aim.** Two or three references this piece should hold up next to, and what it takes from each (`START.md` step 5). The critic and the reviewer compare against them.
 4. **Write the words first,** every label and line, with real and uneven sample data. Write the reading order in one line: first, second, third. Then lay it out.
-5. **Mock it** as an HTML file in `studio/design/` (or the project's own design folder). Shoot it at the three sizes, run the scans in `CHECKS.md`, fix every failure, then look at every picture by eye as well. Get one fresh critic's score with the references beside it (`CHECKS.md` section 4).
+5. **Mock it** as an HTML file in `studio/design/` (or the project's own design folder), built from the project's tokens and the three design guides. Shoot it at the three sizes, run the scans in `CHECKS.md` (including the CSS audit), run the checklists at the end of each guide that applies, fix every failure, then look at every picture by eye as well. Get one fresh critic's score with the references beside it (`CHECKS.md` section 4).
 6. **Show the owner before and after, side by side,** with any brand question in a conflict table. Wait for the OK.
 7. **Build it.** Then check the real screen against the mockup at the same sizes, with the keyboard open where there is an input.
 8. **Report** with before and after pictures and what is unverified.
