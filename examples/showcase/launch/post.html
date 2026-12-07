@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday sourdough</title>
+<style>
+  /* Same ratio as the home page: 1.25 from 16px, rounded. */
+  :root {
+    --flour: #F4EFE6;
+    --crust: #2B1D14;
+    --ember: #B4441C;
+    --t-body: 16px;
+    --t-ask: 31px;
+    --t-hero: 61px;
+    --s-4: 16px;
+    --s-6: 32px;
+    --s-8: 64px;
+    --s-9: 96px;
+    --lh-heading: 1.2;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--flour);
+    color: var(--crust);
+    font-family: Georgia, serif;
+  }
+  .post {
+    box-sizing: border-box;
+    max-width: 420px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: var(--s-9) var(--s-4) var(--s-8);
+    display: flex;
+    flex-direction: column;
+  }
+  .when {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: var(--t-body);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+  h1 {
+    margin: var(--s-6) 0 0;
+    font-size: var(--t-hero);
+    font-weight: 400;
+    line-height: var(--lh-heading);
+  }
+  .time {
+    margin: var(--s-4) 0 0;
+    font-size: var(--t-ask);
+    line-height: var(--lh-heading);
+  }
+  .ask {
+    margin: var(--s-8) 0 0;
+    font-size: var(--t-ask);
+    line-height: var(--lh-heading);
+    color: var(--ember);
+  }
+  .shop {
+    margin: auto 0 0;
+    padding-top: var(--s-8);
+    font-size: var(--t-body);
+  }
+</style>
+</head>
+<body>
+<article class="post">
+  <p class="when">Saturday</p>
+  <h1>Sourdough</h1>
+  <p class="time">out at 7</p>
+  <p class="ask">Pre-order by Thursday.</p>
+  <p class="shop">Corner Bakery</p>
+</article>
+</body>
+</html>

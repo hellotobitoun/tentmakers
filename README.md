@@ -66,6 +66,12 @@ The session says what it found and stops. On your first real job in a new projec
 
 To see it on a filled-in project first, open `examples/corner-bakery/` (a made-up bakery) and run the commands there.
 
+Three finished pieces from that same bakery are in `examples/showcase/`. Only facts from its studio files are used.
+
+- Design: `examples/showcase/design/index.html`
+- Build: `examples/showcase/build/` (`node test_bake.js`)
+- Launch: `examples/showcase/launch/post.html`
+
 ## What it creates in your project
 
 ```
@@ -99,7 +105,7 @@ playbook/
   templates/       project, status, brief, story, report, feedback, brand files
 agents/            gate-reviewer plus seven read-only code reviewers
 tools/             contrast.py, scan.py, css-audit.py, shoot.sh
-examples/          a made-up project with every file filled in
+examples/          a practice project, plus three finished pieces
 tests/check.sh     checks the plugin's own shape
 ```
 
