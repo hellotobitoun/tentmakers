@@ -83,7 +83,7 @@ Run before every release, by an agent, with the page open at 390 and 1440 wide. 
 3. A page title is larger than its section titles, and body text is 16 px or more on phones.
 
 **Space**
-4. Every margin, padding and gap is on the spacing scale (audit: values off the 4 px grid).
+4. Every margin, padding and gap is on the spacing scale (audit: values off the 4 px grid or off the spacing scale).
 5. The gap between sections is larger than the padding inside a card.
 6. Stacked items use only two gap tokens: one between sections and one between cards (name both in the brief).
 
