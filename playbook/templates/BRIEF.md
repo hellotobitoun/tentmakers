@@ -13,10 +13,10 @@ And the one thing it should make them do.
 The page, the screen, the platform, the size.
 
 ## Framework
-For media bigger than one post: the one or two frameworks from the playbook's `FRAMEWORKS.md` this follows, and the goal as a number with a date (a number the owner gave, never one we made up).
+For a launch bigger than one post: the one or two frameworks from the playbook's `FRAMEWORKS.md` this follows, and the goal as a number with a date (a number the owner gave, never one we made up).
 
 ## The aim
-For design and media: the references from `studio/brand/references.md` that fit this job (winners first) and, in one line, what this piece takes from each. One is enough when that is all there is. If there are none, say so here. Never invent one.
+For design and launch: the references from `studio/brand/references.md` that fit this job (winners first) and, in one line, what this piece takes from each. One is enough when that is all there is. If there are none, say so here. Never invent one.
 
 ## What done looks like
 Three to six lines, each true or false about the finished thing.

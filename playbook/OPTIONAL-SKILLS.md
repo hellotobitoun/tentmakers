@@ -45,7 +45,7 @@ A design skill's own palettes, font pairings and "design system" output are used
 
 Skills that merge branches, deploy, run database pushes or set keys are not used. The owner does those.
 
-## Media
+## Launch
 
 | Step | Kind of skill that helps | Examples of names to look for |
 |---|---|---|

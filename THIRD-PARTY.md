@@ -4,7 +4,7 @@
 - https://github.com/affaan-m/ECC, read at commit `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`.
 - Licence: MIT, Copyright (c) 2026 Affaan Mustafa. Full text: `agents/ECC-LICENSE.txt`.
 - Adapted: `agents/typescript-reviewer.md`, `react-reviewer.md`, `swift-reviewer.md`, `database-reviewer.md`, `security-reviewer.md`, `silent-failure-hunter.md`, `seo-specialist.md`. Each has a rules block added at the top (report only, run nothing risky, no secrets, no personal data, the project's rules win) and a new description. The checklists are unchanged. Each file names its source in a comment.
-- Rules summarised in our own words in `playbook/roles/media.md`: adapt the format to the platform, never the voice; specifics beat adjectives; repurpose 3 to 7 claims from one anchor; short video opens on the result; no engagement bait.
+- Rules summarised in our own words in `playbook/roles/launch.md`: adapt the format to the platform, never the voice; specifics beat adjectives; repurpose 3 to 7 claims from one anchor; short video opens on the result; no engagement bait.
 
 ## Sources summarised, not copied
 Each file names its sources at the end. Nothing below is quoted at length or reproduced.

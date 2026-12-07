@@ -1,11 +1,11 @@
 ---
-name: media
-description: "Start a media or marketing job the studio way: load the project's voice, look, audience and past corrections, write a brief with an aim, make it, pass the media gate and get a fresh review before reporting. Use when the user types /media, or asks for a post, carousel, video, ad, email, listing or launch content."
+name: launch
+description: "Start a launch job: load the project's voice, look, audience and past corrections, write a brief with an aim, make it, pass the launch gate and get a fresh review before reporting. Use when the user types /launch, or asks for a post, carousel, video, ad, email, listing or launch content."
 ---
 
-# Media
+# Launch
 
-Role: **media**.
+Role: **launch**.
 
 The playbook is in this plugin, two folders up from this skill's base directory: `<base directory>/../../playbook/`. Every path below that starts with `playbook/` means that folder.
 

@@ -1,6 +1,6 @@
 # Marketing frameworks we use
 
-The strategy behind a piece of media: who it is for, what it says, and how it grows. `roles/media.md` and `gates/media.md` say how to make the piece well; this page helps pick what to say. Every `/media` job that is bigger than one post names one or two of these in its brief.
+The strategy behind a launch piece: who it is for, what it says, and how it grows. `roles/launch.md` and `gates/launch.md` say how to make the piece well; this page helps pick what to say. Every `/launch` job that is bigger than one post names one or two of these in its brief.
 
 Kept in our own words with the source. A framework earns a place only if it changes what we make or how we check it. Where one clashes with a studio rule, the studio rule wins, and the clash is written next to it.
 
@@ -41,7 +41,7 @@ Positioning is the context that makes the value obvious to the best-fit customer
 ### 4. StoryBrand (Donald Miller, *Building a StoryBrand*, 2017)
 The customer is the hero; the brand is the guide. Clarity beats clever. The hero has a problem, meets a guide with empathy and proof, gets a simple plan and a clear call to action, and sees what is at stake.
 - **Use:** website and landing-page copy, sales emails, founder story.
-- **Clash:** its "stakes" uses fear of loss. Ours: no fake urgency (`gates/media.md`). Stakes are said only when they are true and plain, never as pressure.
+- **Clash:** its "stakes" uses fear of loss. Ours: no fake urgency (`gates/launch.md`). Stakes are said only when they are true and plain, never as pressure.
 - **Check:** the reader, not the brand, is the subject of the headline; the plan has three steps or fewer; there is one call to action.
 
 ### 5. Before-After-Bridge (direct-response copywriting)
@@ -53,7 +53,7 @@ Show today's pain, paint the outcome, then make the product the bridge.
 ### 6. Circles of Marketing (Seth Godin, 2012)
 Ads are the weakest lever. Inward from there: the brand story and its people, then the customer's experience, then the product itself. Move one circle inward when choosing what to fix.
 - **Use:** whenever a client asks for more ads or more posts. Ask first whether the product or service is the thing to fix.
-- **Here:** this is "the product is the marketing" (`roles/media.md`) said as a rule for choosing work.
+- **Here:** this is "the product is the marketing" (`roles/launch.md`) said as a rule for choosing work.
 - **Check:** the plan names the innermost circle it could improve, and why it is or is not doing that.
 
 ### 7. The GACC brief (Emily Kramer, MKT1)

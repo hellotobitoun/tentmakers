@@ -1,6 +1,6 @@
 # Motion: numbers, timing and checks
 
-How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/media`. Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
+How anything that moves is directed and checked: web motion in `/design`, films, loops, reels and animated stills in `/launch`. Whatever builds the motion (CSS, an animation library, a video tool), this page gives the numbers to brief it with and the checks it must pass.
 
 Kept in our own words with the source. The playbook's rules still win: real or licensed sound, nothing posted, and the project's brand over any default.
 
@@ -55,7 +55,7 @@ These are starting numbers. A project's own motion rules, and reduced motion, co
 
 ## 4. Timing first
 
-- **Write the clock before the motion.** One timing file (a cue list, `timing.json`, or the score's notes) holds every move, cut and sound hit. Everything reads from it; nothing is timed by hand. For a film this is the treatment in `roles/media.md` step 4, with frame numbers.
+- **Write the clock before the motion.** One timing file (a cue list, `timing.json`, or the score's notes) holds every move, cut and sound hit. Everything reads from it; nothing is timed by hand. For a film this is the treatment in `roles/launch.md` step 4, with frame numbers.
 - **Sound lands on its picture or one frame after it** (16.7 ms at 60 fps), never before: the eye sees the hit and the ear confirms it. Picture and sound are read from the same clock, so they cannot drift.
 - **Sound stays ours or licensed.** The source article synthesizes every sound in code; we do not, except for a draft that is replaced before delivery. Listen to it, do not only measure it.
 - **Code-drawn motion is a pure function of time:** any frame can be drawn on its own from its time alone, with no clocks, no unseeded randomness and nothing carried between frames. Springs are closed-form. This is what lets a frame be checked, re-rendered and looped exactly.

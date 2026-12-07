@@ -8,7 +8,7 @@ Three commands for Claude Code that run design, engineering and marketing work t
 
 - **`/design`** for screens, pages, sites, apps, components, posters and brands.
 - **`/build`** for features, fixes and bugs in apps, sites, tools and backends.
-- **`/media`** for posts, carousels, video, ads, emails, listings and launch content.
+- **`/launch`** for posts, carousels, video, ads, emails, listings and launch content.
 
 Every job follows the same nine steps: find the project, read its brand and past corrections, say what was loaded, fill any missing brand files from real material, write a brief with a clear finish line, do the work, pass a written gate, get a review from an agent that has not seen the work, and report. Then stop.
 
@@ -56,7 +56,7 @@ The session says what it found and stops. On your first real job in a new projec
 ```
 /design the pricing page
 /build add a password reset email
-/media a launch post for the new menu
+/launch a post for the new menu
 ```
 
 To see it on a filled-in project first, open `examples/corner-bakery/` (a made-up bakery) and run the commands there.
@@ -79,11 +79,11 @@ Corrections that hold across all your projects go to `~/.claude/studio/FEEDBACK.
 ## What is inside
 
 ```
-skills/            /design, /build, /media
+skills/            /design, /build, /launch
 playbook/
   START.md         the nine steps every job follows
   RULES.md         rules for every session
-  roles/           how a design, build or media job runs, and what good looks like
+  roles/           how a design, build or launch job runs, and what good looks like
   gates/           the finish line for each role, one checkable line at a time
   CHECKS.md        how to run each check with only this plugin
   design/          interaction, consistency and app-shell guides, each ending in a checklist

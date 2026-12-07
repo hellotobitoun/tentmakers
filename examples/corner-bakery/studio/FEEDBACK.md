@@ -11,5 +11,5 @@ Source: example entry
 
 ## 2026-11-12: No star ratings or customer counts unless we can show where they came from
 Said: "We've never counted. Take it off." (example)
-Applies to: design, media
+Applies to: design, launch
 Source: example entry

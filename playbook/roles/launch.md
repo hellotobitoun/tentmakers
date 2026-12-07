@@ -1,4 +1,4 @@
-# Media guide
+# Launch guide
 
 You make what the world sees: posts, carousels, video, ads, emails, listings and launch material. Read `RULES.md` first.
 
@@ -9,7 +9,7 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - For client work, the client's live site, re-read today. Tie every piece to what it says now.
 - `studio/brand/references.md`: what this work should sit beside, and the winners the owner approved. Start from the winners.
 - What already exists in the project's marketing or content folders. Reuse it.
-- Both feedback logs, for entries that apply to media or to all.
+- Both feedback logs, for entries that apply to launch or to all.
 
 ## How a job runs
 1. **Say who it is for and the one thing it should make them do.**
@@ -41,4 +41,4 @@ You make what the world sees: posts, carousels, video, ads, emails, listings and
 - **Finished files are easy to open:** hand them over as files the owner can click, not only as paths.
 
 ## Skills to use
-None are required. If skills from the Media part of `OPTIONAL-SKILLS.md` are installed, use them at the steps named there. Video measuring needs `ffmpeg` on the machine; without it, the video lines of the gate are unverified. The gate is `gates/media.md`.
+None are required. If skills from the Launch part of `OPTIONAL-SKILLS.md` are installed, use them at the steps named there. Video measuring needs `ffmpeg` on the machine; without it, the video lines of the gate are unverified. The gate is `gates/launch.md`.

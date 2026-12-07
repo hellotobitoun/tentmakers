@@ -8,8 +8,8 @@ warn() { echo "WARN: $*"; }
 for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json README.md LICENSE THIRD-PARTY.md \
   playbook/START.md playbook/RULES.md playbook/CHECKS.md playbook/OPTIONAL-SKILLS.md \
   playbook/PRINCIPLES.md playbook/MOTION.md playbook/FRAMEWORKS.md \
-  playbook/roles/design.md playbook/roles/build.md playbook/roles/media.md \
-  playbook/gates/design.md playbook/gates/build.md playbook/gates/media.md \
+  playbook/roles/design.md playbook/roles/build.md playbook/roles/launch.md \
+  playbook/gates/design.md playbook/gates/build.md playbook/gates/launch.md \
   playbook/templates/PROJECT.md playbook/templates/STATUS.md playbook/templates/BRIEF.md \
   playbook/templates/STORY.md playbook/templates/REPORT.md playbook/templates/FEEDBACK.md \
   playbook/templates/brand/mission.md playbook/templates/brand/voice.md playbook/templates/brand/look.md \
@@ -21,7 +21,7 @@ done
 
 python3 -c "import json,sys; [json.load(open(p)) for p in sys.argv[1:]]" .claude-plugin/plugin.json .claude-plugin/marketplace.json 2>/dev/null || bad "manifest is not valid JSON"
 
-for r in design build media; do
+for r in design build launch; do
   f="skills/$r/SKILL.md"
   [ "$(head -1 "$f")" = "---" ] || bad "$f does not start with frontmatter"
   grep -qx "name: $r" "$f" || bad "$f name is not $r"

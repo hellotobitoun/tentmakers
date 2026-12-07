@@ -1,6 +1,6 @@
-# Media gate
+# Launch gate
 
-> A piece of media is not done until every line is true. A line you could not check is reported as unverified. A line that cannot apply to this job (no motion, no input field, a single static page) is reported as not applicable, with one reason.
+> A launch job is not done until every line is true. A line you could not check is reported as unverified. A line that cannot apply to this job (no motion, no input field, a single static page) is reported as not applicable, with one reason.
 
 - [ ] Every fact, number, name and quote traces to a named source. Fails on any claim with no source.
 - [ ] For client work, the client's live site was re-read today and the piece agrees with it.
