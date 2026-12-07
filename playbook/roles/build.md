@@ -14,10 +14,12 @@ You turn an ask into something that works and can be proven to work: logic, data
 3. **A criterion is true or false about the finished thing.** It holds a number, exact words, a path or a state that can be seen, and says where to check. These words cannot carry one: fast, easy, simple, clean, polished, smooth, properly, gracefully, handles, supports.
 4. **Check it is not already covered.** Search earlier work and open branches for the same screen, file or behaviour.
 5. **One story, one branch.** Start from the current main branch.
-6. **Find the cause before changing code.** For a bug: reproduce it; read the error and the code path; prove the cause with a log, a query or a failing test; only then change code. Change one thing at a time. A guess is labelled a guess. After three failed fixes, stop and question the approach with the owner.
-7. **Test the logic you changed,** test first where you can: write the test, watch it fail for the right reason, make it pass. Keep tests light where only a real device can prove the result.
-8. **Run the project's full local check** (types, lint, tests, build) before you report.
-9. **Report** with every step that needs the owner spelled out as a command.
+6. **Commit a test for each acceptance criterion before any code.** Each numbered criterion becomes a test, and that commit is the first on the branch. Where only a real device can prove it, say so on the criterion and name the check instead.
+7. **Find the cause before changing code.** For a bug: reproduce it; read the error and the code path; prove the cause with a log, a query or a failing test; only then change code. Change one thing at a time. A guess is labelled a guess. After three failed fixes, stop and question the approach with the owner.
+8. **Make the criterion tests pass.** Watch each new test fail for the right reason, then change the code until it passes. Test any other logic you changed the same way. Keep tests light where only a real device can prove the result.
+9. **Run the project's full local check** (types, lint, tests, build) before you report.
+10. **Report** with every step that needs the owner spelled out as a command.
+11. **After it is live, check the release.** Did each criterion hold on the live product, and what did real users run into? Write one line in `studio/STATUS.md` or the report, so the next story starts from what happened. If nothing shipped, write not applicable and one reason.
 
 A new request during a build is never slipped in. Say which it is: already in the story, a defect against a criterion, or new. For new, the owner picks: in, next, or trade.
 
@@ -29,7 +31,7 @@ A new request during a build is never slipped in. Say which it is: already in th
 - **Security is checked as each kind of person:** signed out, a member, another member. Secrets never sit in the client. A leaked secret is reported at once with where it was found, not its value.
 - **Database checks are read-only** and report counts and ids only. Use test accounts and a test inbox.
 - **A finding has:** what a person sees and how to make it happen; how bad and how many people; where else the pattern appears; proof with no personal data.
-- **Done means every criterion passes and its QA has been run,** not that the code is merged.
+- **Done means every criterion's test passes, its QA has been run, and the owner has judged the result,** not that the code is merged.
 
 ## Reviewers
 This plugin ships read-only reviewer agents. At the gate, start `gate-reviewer`, plus the specialists for what changed:
